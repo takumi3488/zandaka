@@ -9,7 +9,7 @@
     "catalog": {
       "zod": "^4.5.4",
       "typescript": "^6.0.3",
-      "varlock": "1.23.0",
+      "varlock": "1.25.0",
       "@libsql/client": "0.18.0",
       "libsql": "0.5.29",
       "@orpc/server": "^1.15.6",
@@ -40,7 +40,7 @@
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261202.1",
+    "@cloudflare/workers-types": "5.20261203.1",
     "@playwright/test": "1.65.2",
     "@types/node": "26.6.11",
     "@zandaka/config": "workspace:*",
