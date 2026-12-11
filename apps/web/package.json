@@ -22,7 +22,7 @@
     "@solidjs/meta": "1.0.0-next.2",
     "@solidjs/router": "2.0.1",
     "@solidjs/web": "2.0.5",
-    "@tanstack/query-core": "5.108.6",
+    "@tanstack/query-core": "5.108.7",
     "@tanstack/solid-query": "6.0.0-rc.6",
     "@zandaka/api": "workspace:*",
     "@zandaka/db": "workspace:*",
@@ -41,7 +41,7 @@
     "filesystem-routing": "0.5.0",
     "tailwindcss": "4.3.5",
     "typescript": "catalog:",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "workbox-window": "7.4.1",
     "wrangler": "4.171.1"
   },
