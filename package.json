@@ -9,7 +9,7 @@
     "catalog": {
       "zod": "^4.5.4",
       "typescript": "^6.0.3",
-      "varlock": "1.25.0",
+      "varlock": "1.26.0",
       "@libsql/client": "0.18.0",
       "libsql": "0.5.29",
       "@orpc/server": "^1.15.6",
