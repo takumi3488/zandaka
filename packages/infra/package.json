@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check-types": "tsc --noEmit",
+    "check-types": "bun check --no-script",
     "dev": "alchemy dev",
     "deploy": "alchemy deploy",
     "destroy": "alchemy destroy"
@@ -20,7 +20,6 @@
     "@zandaka/config": "workspace:*",
     "alchemy": "2.0.0-beta.88",
     "effect": "4.2.1",
-    "typescript": "catalog:",
     "varlock": "catalog:"
   }
 }

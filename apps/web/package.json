@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "tsc -b ../../packages/api && vite build",
-    "check-types": "tsc -b ../../packages/api && tsc --noEmit",
+    "build": "bun check --no-script -p ../../packages/api && vite build",
+    "check-types": "bun check --no-script",
     "start": "vite preview",
     "preview": "vite preview",
     "generate-pwa-assets": "pwa-assets-generator",
@@ -40,7 +40,6 @@
     "@zandaka/infra": "workspace:*",
     "filesystem-routing": "0.5.0",
     "tailwindcss": "4.3.5",
-    "typescript": "catalog:",
     "vite": "8.4.2",
     "workbox-window": "7.4.1",
     "wrangler": "4.173.1"

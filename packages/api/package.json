@@ -6,9 +6,8 @@
     "./*": "./src/*.ts"
   },
   "scripts": {
-    "build": "tsc -b",
-    "check-types": "tsc -b",
-    "test": "node --import tsx --test --test-timeout=60000 src/*.test.ts"
+    "check-types": "bun check --no-script",
+    "test": "bun test --timeout 60000"
   },
   "dependencies": {
     "@openrouter/ai-sdk-provider": "^3.1.0",
@@ -23,8 +22,6 @@
   },
   "devDependencies": {
     "@zandaka/config": "workspace:*",
-    "miniflare": "5.20261208.1",
-    "tsx": "4.23.16",
-    "typescript": "catalog:"
+    "miniflare": "5.20261208.1"
   }
 }
