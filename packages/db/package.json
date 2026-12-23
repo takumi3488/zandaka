@@ -6,8 +6,7 @@
     "./*": "./src/*.ts"
   },
   "scripts": {
-    "build": "tsc -b",
-    "check-types": "tsc -b",
+    "check-types": "bun check --no-script",
     "db:generate": "drizzle-kit generate",
     "db:migrate:deploy": "drizzle-kit migrate"
   },
@@ -20,7 +19,6 @@
   "devDependencies": {
     "@zandaka/config": "workspace:*",
     "drizzle-kit": "1.0.0-rc.5-ab785fc",
-    "typescript": "catalog:",
     "varlock": "catalog:"
   }
 }

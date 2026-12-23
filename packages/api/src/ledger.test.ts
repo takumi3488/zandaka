@@ -477,10 +477,7 @@ test("receipt lifecycle retains shared evidence until the final entry and cleans
     assert.ok(shared.receiptId);
     const stored = await getReceipt(fixture.db, fixture.receipts, fundId, shared.receiptId!);
     assert.equal(stored.httpMetadata?.contentType, "image/jpeg");
-    assert.deepEqual(
-      [...new Uint8Array(await new Response(stored.body).arrayBuffer())],
-      [0xff, 0xd8, 0xff, 0xd9],
-    );
+    assert.deepEqual([...new Uint8Array(await stored.arrayBuffer())], [0xff, 0xd8, 0xff, 0xd9]);
     await assert.rejects(
       getReceipt(fixture.db, fixture.receipts, otherFund, shared.receiptId!),
       hasCode("NOT_FOUND"),
@@ -976,7 +973,7 @@ test("receipt put failures are sanitized and post-commit batch response loss rec
       recovered.receiptId!,
     );
     assert.deepEqual(
-      [...new Uint8Array(await new Response(restoredEvidence.body).arrayBuffer())],
+      [...new Uint8Array(await restoredEvidence.arrayBuffer())],
       [0xff, 0xd8, 0xff, 0xd9],
     );
   } finally {
