@@ -21,13 +21,13 @@
     "@orpc/zod": "catalog:",
     "@solidjs/meta": "1.0.0-next.2",
     "@solidjs/router": "2.0.1",
-    "@solidjs/web": "2.0.5",
-    "@tanstack/query-core": "5.108.7",
-    "@tanstack/solid-query": "6.0.0-rc.6",
+    "@solidjs/web": "2.0.6",
+    "@tanstack/query-core": "5.108.9",
+    "@tanstack/solid-query": "6.0.0-rc.7",
     "@zandaka/api": "workspace:*",
     "@zandaka/db": "workspace:*",
     "libsql": "catalog:",
-    "solid-js": "2.0.5",
+    "solid-js": "2.0.6",
     "varlock": "catalog:",
     "vite-plugin-pwa": "^2.0.0",
     "zod": "catalog:"
@@ -40,9 +40,9 @@
     "@zandaka/infra": "workspace:*",
     "filesystem-routing": "0.5.0",
     "tailwindcss": "4.3.5",
-    "vite": "8.4.2",
+    "vite": "8.4.5",
     "workbox-window": "7.4.1",
-    "wrangler": "4.173.1"
+    "wrangler": "4.177.0"
   },
   "engines": {
     "node": ">=24"
