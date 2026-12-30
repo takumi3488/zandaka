@@ -10,7 +10,23 @@ export const db = Cloudflare.D1.Database("database", {
 
 export const receipts = Cloudflare.R2.Bucket("receipts");
 
+// Exported to the self-hosted OTLP gateway. Invocation logs are off so request
+// headers and URLs are not recorded.
+const observability = {
+  enabled: true,
+  logs: {
+    enabled: true,
+    invocationLogs: false,
+    destinations: ["otel-gateway-logs"],
+  },
+  traces: {
+    enabled: true,
+    destinations: ["otel-gateway-traces"],
+  },
+};
+
 export const web = Cloudflare.Website.Vite("web", {
+  observability,
   rootDir: "../../apps/web",
   compatibility: {
     flags: ["nodejs_compat", "global_fetch_strictly_public"],
@@ -35,6 +51,7 @@ export const receiptCleanup = Cloudflare.Worker("receipt-cleanup", {
   env: { DB: db, RECEIPTS: receipts },
   crons: ["17 * * * *"],
   workersDev: false,
+  observability,
 });
 
 export type WebEnv = Cloudflare.InferEnv<typeof web>;
