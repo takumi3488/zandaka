@@ -14,6 +14,7 @@ export const receipts = Cloudflare.R2.Bucket("receipts");
 // headers and URLs are not recorded.
 const observability = {
   enabled: true,
+  redactQueryString: true,
   logs: {
     enabled: true,
     invocationLogs: false,
